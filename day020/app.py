@@ -26,19 +26,19 @@ def index():
 @app.route("/add", methods=["GET","POST"])
 def add_contact():
     if request.method == "POST":
-        name = request.form.get("name")
+        name = request.form.get("name", "").strip()
         if not name:
             flash("Name is required", "error")
             return redirect(url_for("add_contact"))
         
-        phone = request.form.get("phone")
+        phone = request.form.get("phone","").strip()
         if len(phone) != 10 or not phone.isdigit():
-            flash("Invalid number!")
+            flash("Invalid number!", "error")
             return redirect(url_for("add_contact"))
         
-        email = request.form.get("email")
+        email = request.form.get("email","").strip()
         if "@" not in email or "." not in email:
-            flash("Invalid email")
+            flash("Invalid email", "error")
             return redirect(url_for("add_contact"))
 
         new_contact = Contact(name=name, phone=phone, email=email)
