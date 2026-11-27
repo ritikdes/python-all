@@ -38,3 +38,20 @@ A record of learning Python and web development, from basics to a deployed Flask
 | 21 | SQLAlchemy models, summaries in SQL | Expense tracker on SQLAlchemy (`models.py`, `migrate.py`) | [day021](./day021) |
 | 22 | Login, password hashing, per-user data | Expense tracker with accounts | [day022](./day022) |
 | 23 | `pytest`, deployment | `expense-tracker-web`, live on Render | [day023](./day023) |
+
+
+## What's Next (Weekly Goals)
+
+After Day 23, I switched from daily counts to weekly goals since projects and problem-solving take varying amounts of time. Each week focuses on:
+
+* 5 DSA practice days
+* 1 hint-free build
+* 1 application or deployment task
+
+## What I Learned
+
+Moving from small CLI scripts to a deployed Flask app showed how much work happens outside writing basic routes. Writing tests with `pytest` taught me the importance of isolating test databases so test runs don't leak state into each other, and deploying on Render highlighted the differences between local SQLite setups and production PostgreSQL with Gunicorn.
+
+## Skills
+
+Python · Flask · SQLAlchemy · PostgreSQL · SQLite · pytest · HTML/CSS · Git & GitHub · REST APIs · Pydantic
